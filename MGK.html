@@ -1,0 +1,29 @@
+‎<!DOCTYPE html>
+‎<html>
+‎<body style="text-align:center; font-family:Arial;">
+    ‎  <h1>Mariama G Kamara<br>Will you be my valentine? 💖 </h1>
+    ‎  <button onclick="yesClicked()">Yes😊</button>
+    ‎  <button id="noBtn" onmouseover="moveNo()" onclick="noClicked()">No🥺</button>
+    ‎
+    ‎  <script>
+        ‎ function yesClicked() {
+            ‎ alert("Send a Screenshot to bril jor🥱\nBy clicking YES you've agree to:\nUnlimited cuddles🫂🫠\nLifetime supply of terrible jokes\nI know you won't agree to the lullabies but we'll find option B\nOhh let's not forget d sweet n naughty moments🙃🤤\nEffective immediately");
+            ‎
+        }
+        ‎ function noClicked() {
+            ‎ alert("No escaping 😏");
+            ‎
+        }
+        ‎ function moveNo() {
+            ‎ let btn = document.getElementById("noBtn");
+            ‎ btn.style.position = "absolute";
+            ‎ btn.style.top = Math.random() * window.innerHeight + "px";
+            ‎ btn.style.left = Math.random() * window.innerWidth + "px";
+            ‎
+        }
+        ‎
+    </script>
+    ‎
+</body>
+‎
+</html>
